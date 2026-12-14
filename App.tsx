@@ -57,7 +57,7 @@ export default function App() {
           <Image
             style={styles.weatherIcon}
             source={{
-              uri: `https://openweathermap.org/img/wn/${weather?.weather[0].icon}@2x.png`
+              uri: `https://openweathermap.org/img/wn/${weather?.weather[0].icon}@4x.png`
             }}
           />
           <Text style={styles.description}>
