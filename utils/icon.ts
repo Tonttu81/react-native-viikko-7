@@ -1,3 +1,0 @@
-const weatherIcons = {
-    'overcast clouds'
-}
