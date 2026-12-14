@@ -29,10 +29,11 @@ export default function App() {
           console.error(`Error while fetching weather: ${res.status} ${res.statusText}`);
           return;
         }
-        setWeather(await res.json());        
+        const data: WeatherResponse = await res.json();
+        setWeather(data);
         setErrorMessage('');
       } catch (error) {
-        console.error(error)
+        console.error(error);
         setErrorMessage('Failed to get location, make sure that location services are enabled');
       }
       setLoading(false);
