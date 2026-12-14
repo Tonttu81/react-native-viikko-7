@@ -1,0 +1,3 @@
+const weatherIcons = {
+    'overcast clouds'
+}
